@@ -140,7 +140,7 @@ address .copy { color: #AFC0DA; font-size: 15px; }
 @media (max-width: 719px) {
   html { scroll-padding-top: 116px; }  /* 휴대폰 머리띠는 로고+메뉴 두 줄이라 더 높다 */
   .top__in { flex-direction: column; align-items: stretch; gap: 0; padding-top: 8px; }
-  .brand img { width: 32px; height: 32px; }
+  .brand img { width: 32px; height: auto; }
   .nav { overflow-x: auto; margin: 0 calc(-1 * var(--gutter)); padding: 0 var(--gutter); scrollbar-width: none; }
   .nav::-webkit-scrollbar { display: none; }
   .nav a { padding: 0 10px; }
