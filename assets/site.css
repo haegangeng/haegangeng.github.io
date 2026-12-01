@@ -127,18 +127,15 @@ h1, h2 { color: var(--ink); text-wrap: balance; }
 
 .mail { font-weight: 600; }
 .contact-line .k { display: inline-block; min-width: 4em; color: var(--muted); }
-address { margin-top: 24px; font-style: normal; line-height: 1.9; }
-address .k { display: inline-block; min-width: 4em; color: #AFC0DA; }
-.maplink { display: inline-flex; align-items: center; min-height: 44px; margin-left: 8px; font-weight: 600; }
+/* 개조식 목록 아래 한 줄 비우고 시작, 모든 줄 같은 간격 */
+address { margin-top: 1.9em; font-style: normal; line-height: 1.9; }
+address .k { display: inline-block; min-width: 4.5em; color: #AFC0DA; }
+/* 줄 높이를 키우지 않는 인라인 링크 — 위아래 여백으로 누르는 영역 확보(24px 이상) */
+.maplink { margin-left: 8px; padding: 6px 0; font-weight: 600; }
+address .copy { color: #AFC0DA; font-size: 15px; }
 
-/* 바닥 */
-.foot { padding: 32px 0 calc(32px + env(safe-area-inset-bottom)); color: var(--muted); font-size: 15px; }
-.corp { margin: 0 0 12px; display: grid; gap: 2px; }
-.corp > div { display: flex; flex-wrap: wrap; gap: 0 12px; }
-.corp dt { min-width: 7.5em; color: var(--text); font-weight: 600; }
-.corp dd { margin: 0; }
-.copy { margin: 0; }
-
+/* 문의 띠가 페이지 끝 — 회사 정보·저작권 포함(바닥 띠 통합) */
+#contact { padding-bottom: calc(clamp(48px, 8vw, 88px) + env(safe-area-inset-bottom)); }
 /* 휴대폰: 메뉴는 한 줄, 넘치면 그 안에서만 가로로 */
 @media (max-width: 719px) {
   html { scroll-padding-top: 116px; }  /* 휴대폰 머리띠는 로고+메뉴 두 줄이라 더 높다 */
